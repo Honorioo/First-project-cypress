@@ -1,4 +1,4 @@
-import { faker, simpleFaker } from "@faker-js/faker";
+import { faker } from "@faker-js/faker";
 
 describe("Teste API", () => {
     it("GET Users ALL", () => {
