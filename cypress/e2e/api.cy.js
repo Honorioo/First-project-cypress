@@ -13,7 +13,7 @@ describe("Teste API", () => {
         cy.createUser(name, email, gender, status);
         
         cy.get("@createdUserId").then((userId) => {
-            cy.refrechUser(userId, name, email, gender, status);
+            cy.editUser(userId, name, email, gender, status);
             cy.searchID(userId);
             cy.deleteUser(userId);
         });

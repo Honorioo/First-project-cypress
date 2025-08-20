@@ -80,7 +80,7 @@ Cypress.Commands.add("searchID", (id) => {
     });
 });
 
-Cypress.Commands.add("refrechUser", (id, name, email, gender, status) => {
+Cypress.Commands.add("editUser", (id, name, email, gender, status) => {
     cy.request({
         method: "PUT",
         url: url + id,
