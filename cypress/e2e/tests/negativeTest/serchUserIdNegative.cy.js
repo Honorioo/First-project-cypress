@@ -1,5 +1,3 @@
-import { faker } from "@faker-js/faker";
-
 const url = "https://gorest.co.in/public/v2/users/"
 const key = "53ec74dc90aef836916af1341cd646bd291a7df156b47da7e81a47bc08a3160b"
 
