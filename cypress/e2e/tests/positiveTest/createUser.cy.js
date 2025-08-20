@@ -26,6 +26,11 @@ describe("Postive Test Create User",() => {
             expect(postResponse.body).to.have.property('email');
             expect(postResponse.body).to.have.property('gender');
             expect(postResponse.body).to.have.property('status');
+
+            let userId = postResponse.body.id
+
+            cy.deleteUser(userId)
+            
         })
     })
 })
