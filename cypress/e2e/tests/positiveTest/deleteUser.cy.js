@@ -9,8 +9,8 @@ const gender = faker.person.sexType();
 const status = "active";
 
 
-describe("Positive Test Update User", () => {
-    it('Teste', () => {
+describe("Positive Test Delete User", () => {
+    it('Test Delete User', () => {
         cy.createUser(name, email, gender, status)
 
         cy.get("@createdUserId").then((userId) => {

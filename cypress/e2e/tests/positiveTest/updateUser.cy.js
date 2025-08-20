@@ -10,7 +10,7 @@ const status = "active";
 
 
 describe("Positive Test Update User", () => {
-    it('Teste', () => {
+    it('Test Update User', () => {
         cy.createUser(name, email, gender, status)
 
         cy.get("@createdUserId").then((userId) => {
