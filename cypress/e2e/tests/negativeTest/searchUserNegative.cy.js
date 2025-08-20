@@ -12,15 +12,9 @@ describe('Positive Test Search User', () => {
                     `Bearer ${key}`,
                 "Content-Type": "application/json",
             },
+            failOnStatusCode: false
         }).then((getResponse) => {
-            expect(getResponse.status).to.equal(200);
-            getResponse.body.forEach((element) => {
-                expect(element).to.have.property("id");
-                expect(element).to.have.property("name");
-                expect(element).to.have.property("email");
-                expect(element).to.have.property("gender");
-                expect(element).to.have.property("status");
-            });
+            expect(getResponse.status).to.equal(401);
         });
     })
 })

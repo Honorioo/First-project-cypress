@@ -17,19 +17,10 @@ describe("Postive Test Create User",() => {
                 "email": "Teste.com.falho",
                 "gender": "men",
                 "status": "activre"
-            }
+            },
+            failOnStatusCode: false
         }).then((postResponse) =>{
-            expect(postResponse.status).to.equal(201);
-            expect(postResponse.body).to.have.property('id');
-            expect(postResponse.body).to.have.property('name');
-            expect(postResponse.body).to.have.property('email');
-            expect(postResponse.body).to.have.property('gender');
-            expect(postResponse.body).to.have.property('status');
-
-            let userId = postResponse.body.id
-
-            cy.deleteUser(userId)
-            
+            expect(postResponse.status).to.equal(422);            
         })
     })
 })
