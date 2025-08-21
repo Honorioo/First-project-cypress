@@ -1,5 +1,5 @@
 const url = "https://gorest.co.in/public/v2/users/";
-const key = "53ec74dc90aef836916af1341cd646bd291a7df156b47da7e81a47bc08a4277b";
+const key = "98b1d0d534625e460d1a84dd925c0494e07006cc37816c3534d05f2aa5e54f9b"
 
 //Teste a chave de acesso errada
 describe("Negative Test Delete User", () => {
