@@ -3,7 +3,7 @@ const key = "53ec74dc90aef836916af1341cd646bd291a7df156b47da7e81a47bc08a3160b"
 
 
 //Teste passando um parâmetro diferente
-describe("Positive Test GET ID User", () => {
+describe("Negative Test GET ID User", () => {
     it('GET ID User', () => {
         cy.request({
             method: "GET",

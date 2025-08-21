@@ -2,7 +2,7 @@ const url = "https://gorest.co.in/public/v2/users/"
 const key = "53ec74dc90aef836916af1341cd646bd291a7df156b47da7e81a47bc08a5680b"
 
 //Teste negativo passando a key errada
-describe('Positive Test Search User', () => {
+describe('Negative Test Search User', () => {
     it("GET User all", () =>{
         cy.request({
             method: "GET",
